@@ -1,0 +1,9 @@
+Una plataforma tecnológica orientada a la participación ciudadana requiere
+obligatoriamente de una base de datos, autenticación y protección de información
+para asegurar su viabilidad técnica y legitimidad social. La base de datos actúa
+como el núcleo organizativo, estructurando los reportes y evidencias comunitarias
+de forma permanente para garantizar un seguimiento transparente y riguroso. Por
+su parte, la autenticación valida accesos y delimita roles, mitigando el riesgo
+de sabotaje o suplantación. Finalmente, la protección estricta de la información
+blinda los datos sensibles de filtraciones dañinas, cimentando un ecosistema de
+confianza mutua y corresponsabilidad indispensable para el tejido democrático local.

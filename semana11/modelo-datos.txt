@@ -1,0 +1,27 @@
+Entidad: Incidencia
+
+Campos principales:
+- id (Identificador único, número entero autoincremental)
+- categoria (Tipo de incidencia, ej: infraestructura, ambiental, seguridad)
+- descripcion (Detalle de la problemática reportada)
+- fecha_registro (Fecha y hora en que se creó el reporte)
+- estado (Fase actual, ej: pendiente, en desarrollo, terminado)
+
+Propósito:
+Centralizar y organizar los reportes comunitarios y evidencias para facilitar su 
+priorización y seguimiento dentro del backlog.
+
+---
+
+Entidad: Asignacion
+
+Campos principales:
+- id (Identificador único de la asignación)
+- incidencia_id (Llave foránea conectada con la entidad Incidencia)
+- responsable_rol (Rol o miembro del equipo de veeduría asignado)
+- fecha_actualizacion (Último cambio registrado en el proceso)
+- notas_seguimiento (Comentarios internos sobre el avance o gestión)
+
+Propósito:
+Garantizar la trazabilidad del proceso, permitiendo verificar quién está a cargo 
+del caso y qué acciones se han tomado en cada iteración.

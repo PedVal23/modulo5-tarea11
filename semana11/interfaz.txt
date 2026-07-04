@@ -1,0 +1,25 @@
+El texto se organizó en 4 párrafos que detallan exactamente los elementos del ejemplo:
+
+-El formulario para crear una causa sin recolectar información sensible.
+-La vista de causas disponibles para lectura ciudadana.
+-El botón para apoyar integrado junto a su respectivo contador de apoyos.
+-Un cierre metodológico que recalca la claridad, simplicidad y la protección a 
+la privacidad del usuario dentro de la interfaz.
+
+
+DESARROLLO
+
+La interfaz gráfica de la plataforma contará con un formulario sencillo e intuitivo 
+para crear una causa, el cual solicitará únicamente los campos de título, descripción y 
+fecha de inicio, garantizando un registro directo sin recolectar datos personales.
+
+Asimismo, dispondrá de una sección con la vista de causas disponibles organizada de forma 
+clara, permitiendo a cualquier ciudadano leer los proyectos comunitarios activos en su entorno.
+
+Cada una de estas causas publicadas incluirá de manera integrada un botón para apoyar 
+la causa y un contador de apoyos numérico y visible en tiempo real que refleje la 
+participación colectiva.
+
+La interfaz completa está diseñada bajo principios de claridad y simplicidad, 
+asegurando una navegación fluida que promueva el control social sin exponer bajo 
+ninguna circunstancia información privada de los usuarios.

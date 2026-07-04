@@ -1,0 +1,6 @@
+El login es el proceso de autenticación que permite validar la identidad
+de un usuario antes de concederle acceso a funciones específicas del sistema.
+Es fundamental proteger ciertas rutas dentro de la aplicación porque contienen
+información privada, acciones administrativas o registros internos de la veeduría.
+Por motivos de seguridad, nunca se deben exponer públicamente datos como contraseñas,
+documentos de identidad, teléfonos, direcciones, tokens de acceso o llaves de API.
